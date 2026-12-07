@@ -1,4 +1,4 @@
-# Vadym Hrybov
+# Vadym
 
 AI Automation Specialist from Vinnytsia, Ukraine. Open to remote work during Kyiv daytime hours, full-time or contract.
 
@@ -23,7 +23,3 @@ n8n, Claude API, OpenAI API, JavaScript, Node.js, Python, PostgreSQL, SQL, Docke
 ## About the public repositories
 
 Most public repositories here are homework from my Full Stack course at Genius Space (HTML, CSS, JavaScript, React). My AI and Android work is in private repositories. I can walk you through it on a call with screen sharing.
-
-## Contact
-
-LinkedIn: https://www.linkedin.com/in/vadym-hrybov
